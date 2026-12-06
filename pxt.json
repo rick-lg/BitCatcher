@@ -1,6 +1,6 @@
 {
     "name": "bitcatcher",
-    "description": "BitCatcher robot / controller / test firmware for micro:bit (ESC arming at 60 Hz / 1497 us neutral)",
+    "description": "BitCatcher robot and controller blocks for micro:bit V2",
     "dependencies": {
         "core": "*",
         "radio": "*",
