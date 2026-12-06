@@ -18,9 +18,9 @@ Tested on hardware (2026-12-04), except the `start BitCatcher as ... with pair c
 Or set up a project yourself:
 
 1. Open https://makecode.microbit.org/ and click **New Project**.
-2. Click **Extensions** (in the block list, or the gear menu), paste `https://github.com/rick-lg/BitCatcher` into the search box and pick **bitcatcher**. To pin this exact version instead, click the gear, then **Project Settings**, **Edit settings as text**, and add this line to `dependencies`:
+2. Click **Extensions** (in the block list, or the gear menu), paste `https://github.com/rick-lg/bitcatcher` into the search box and pick **bitcatcher**. To pin this exact version instead, click the gear, then **Project Settings**, **Edit settings as text**, and add this line to `dependencies`:
 
-   `"bitcatcher": "github:rick-lg/BitCatcher#v0.5.7"`
+   `"bitcatcher": "github:rick-lg/bitcatcher#v0.5.7"`
 
 3. Build the **robot** program below and download it to the robot's micro:bit.
 4. Build the **controller** program below and download it to the controller's micro:bit. Use the same pair code and choose the gamepad you have.
@@ -132,14 +132,6 @@ Full programs in `examples/`. Paste one into `main.ts` (JavaScript view) in a pr
 | `controller-tinkerbott.ts` | a controller on a TinkerBott |
 
 The two robot programs also work on the controller: change the last line to `BitCatcherBoard.Controller` and set the gamepad.
-
-## Tutorial
-
-`tutorial.md` builds the robot program step by step. It loads the extension at tag `v0.5.7`. Open it at:
-
-https://makecode.microbit.org/#tutorial:github:rick-lg/BitCatcher/tutorial
-
-To try changes to it before they are pushed, paste it into the [Tutorial Tool](https://makecode.com/tutorial-tool), pick micro:bit and click **Run**.
 
 ## All blocks
 
@@ -272,7 +264,7 @@ Constants at the top of `main.ts`, without blocks. Do not change them without re
 
 ## Editing
 
-Edit `main.ts` in JavaScript; there is no `main.blocks`. Keep `README.md`, `examples/`, `tutorial.md` and `test.ts` in step with it.
+Edit `main.ts` in JavaScript; there is no `main.blocks`. Keep `README.md`, `examples/` and `test.ts` in step with it.
 
 #### Metadata (used for search, rendering)
 
