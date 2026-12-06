@@ -2,7 +2,7 @@
 
 Robot, controller and test firmware for the BitCatcher robot, as MakeCode blocks. **micro:bit V2 only.** All the code is in `main.ts`.
 
-## Status: 0.5.7
+## Status: 0.5.8
 
 Tested on hardware (2026-12-04), except the `start BitCatcher as ... with pair code` block, which is not yet bench-tested.
 
@@ -20,7 +20,7 @@ Or set up a project yourself:
 1. Open https://makecode.microbit.org/ and click **New Project**.
 2. Click **Extensions** (in the block list, or the gear menu), paste `https://github.com/rick-lg/bitcatcher` into the search box and pick **bitcatcher**. To pin this exact version instead, click the gear, then **Project Settings**, **Edit settings as text**, and add this line to `dependencies`:
 
-   `"bitcatcher": "github:rick-lg/bitcatcher#v0.5.7"`
+   `"bitcatcher": "github:rick-lg/bitcatcher#v0.5.8"`
 
 3. Build the **robot** program below and download it to the robot's micro:bit.
 4. Build the **controller** program below and download it to the controller's micro:bit. Use the same pair code and choose the gamepad you have.
